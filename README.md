@@ -1,8 +1,16 @@
 # Rare variant burden complements polygenic risk in breast cancer diagnosis and is associated with earlier diagnosis
 
-**Preprint:** [Read on medRxiv](https://www.medrxiv.org/content/10.64898/2026.10.17.26365799v1) · Version 1
+**Preprint:** [Read on medRxiv](https://www.medrxiv.org/content/10.64898/2026.10.17.26365799v1
+        
+        
+        
+        
+        
+        
+        
+        ) · Version 1
 
-[![Figure 1. Cohort and genetic analysis workflow](Figure_01.svg)](fig1_editable.pdf)
+[![Figure 1. Cohort and genetic analysis workflow](figure01.svg)](figure01.svg)
 
 *Figure 1. Study cohort, polygenic risk scoring, rare-variant burden construction, and downstream analyses.* [Download editable PDF](fig1_editable.pdf).
 
