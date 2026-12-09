@@ -3,8 +3,7 @@
 **Preprint:** [Read on medRxiv](https://www.medrxiv.org/content/10.64898/2026.10.17.26365799v1)
         
         
-
-[![Figure 1. Cohort and genetic analysis workflow](figure01.svg)](figure01.svg)
+[![Figure 1. Cohort and genetic analysis workflow](figure_01.pdf)](figure01.pdf)
 
 *Figure 1. Study cohort, polygenic risk scoring, rare-variant burden construction, and downstream analyses.* [Download editable PDF](fig1_editable.pdf).
 
